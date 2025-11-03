@@ -17,14 +17,14 @@ export default function App() {
     <NavigationContainer>
       <Tab.Navigator
         screenOptions={{
-          tabBarActiveTintColor : '#F5F5DC',        // Cor texto tab ativa (Off-White)
-          tabBarActiveBackgroundColor : '#612a0a',  // Cor fundo tab ativa (Verde)
-          tabBarInactiveTintColor: '#F5F5DC',       // Cor texto tab Inativa (Off-White)
-          tabBarInactiveBackgroundColor: '#8B4513', // Cor fundo tab Inativa (Marrom)
-          headerStyle: { backgroundColor: '#582711' }, // Cor fundo cabecalho (Verde)
-          headerTintColor: '#F5F5DC',               // Cor texto do cabecalho (Off-White)
-          tabBarStyle: { backgroundColor: '#5C2E00' }, // Cor da barra de abas (Marrom Escuro)
-          tabBarShowLabel: true ,                       // Remove o texto    
+          tabBarActiveTintColor : '#F5F5DC',        
+          tabBarActiveBackgroundColor : '#612a0a',  
+          tabBarInactiveTintColor: '#F5F5DC',     
+          tabBarInactiveBackgroundColor: '#8B4513', 
+          headerStyle: { backgroundColor: '#582711' }, 
+          headerTintColor: '#F5F5DC',              
+          tabBarStyle: { backgroundColor: '#5C2E00' }, 
+          tabBarShowLabel: true ,                       
         }}
       >
 
